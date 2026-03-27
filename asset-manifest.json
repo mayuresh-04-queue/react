@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/my-app/static/css/main.79a390a2.css",
-    "main.js": "/my-app/static/js/main.af2ad987.js",
-    "static/js/453.3b6caff6.chunk.js": "/my-app/static/js/453.3b6caff6.chunk.js",
-    "index.html": "/my-app/index.html",
-    "main.79a390a2.css.map": "/my-app/static/css/main.79a390a2.css.map",
-    "main.af2ad987.js.map": "/my-app/static/js/main.af2ad987.js.map",
-    "453.3b6caff6.chunk.js.map": "/my-app/static/js/453.3b6caff6.chunk.js.map"
+    "main.css": "/react/static/css/main.79a390a2.css",
+    "main.js": "/react/static/js/main.5018e304.js",
+    "static/js/453.3b6caff6.chunk.js": "/react/static/js/453.3b6caff6.chunk.js",
+    "index.html": "/react/index.html",
+    "main.79a390a2.css.map": "/react/static/css/main.79a390a2.css.map",
+    "main.5018e304.js.map": "/react/static/js/main.5018e304.js.map",
+    "453.3b6caff6.chunk.js.map": "/react/static/js/453.3b6caff6.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.79a390a2.css",
-    "static/js/main.af2ad987.js"
+    "static/js/main.5018e304.js"
   ]
 }
